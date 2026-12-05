@@ -1,92 +1,154 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Liens de mes pages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080706">
+  <title>ACH PARFUM | Nos réseaux</title>
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: 'Tahoma', sans-serif;
-      background: url("https://i.ibb.co/YFjTk6Fd/1757063072626.jpg") no-repeat center center fixed;
-      background-size: contain;
-      background-color: #ffffff;
       margin: 0;
-      padding: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 50% 15%, #382713 0%, #15100a 35%, #050505 80%);
+      color: #e9b94f;
       text-align: center;
-      direction: ltr;
-      color: #ffffff;
+      padding: 35px 15px;
+    }
+
+    .logo {
+      width: 210px;
+      max-width: 75%;
+      height: auto;
+      margin: 0 auto 15px;
+      display: block;
+      filter: drop-shadow(0 0 15px rgba(220, 165, 55, 0.18));
     }
 
     h1 {
-      margin-top: 50px;
-      font-size: 28px;
-      font-weight: bold;
-      color: #ffffff;
-      text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+      font-size: 25px;
+      color: #e9b94f;
+      margin: 10px 0;
+      letter-spacing: 2px;
+    }
+
+    .subtitle {
+      color: #b8a47c;
+      font-size: 13px;
+      margin-bottom: 35px;
+      letter-spacing: 1px;
     }
 
     .container {
-      margin-top: 40px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 20px;
+      gap: 16px;
+      width: 100%;
+      max-width: 380px;
+      margin: auto;
     }
 
     .link-card {
-      background: rgba(255, 255, 255, 0.9);
-      color: #000000;
-      width: 80%;
-      max-width: 350px;
-      padding: 15px;
-      border-radius: 15px;
-      box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+      width: 100%;
+      padding: 17px 20px;
+      border: 1px solid rgba(218, 170, 75, 0.55);
+      border-radius: 12px;
+      background: linear-gradient(120deg, #211a10, #100e0b);
+      color: #f1d18b;
       text-decoration: none;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: bold;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      transition: transform 0.2s, background 0.3s;
+      gap: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+      transition: 0.3s ease;
     }
 
     .link-card i {
       font-size: 22px;
+      color: #e6b64d;
     }
 
     .link-card:hover {
-      transform: scale(1.05);
-      background: #ffffff;
+      transform: translateY(-4px);
+      background: linear-gradient(120deg, #49351a, #21170b);
+      border-color: #f5d17a;
+      box-shadow: 0 5px 22px rgba(218,170,75,0.2);
     }
 
-    /* ألوان خاصة */
-    .facebook { color: #1877f2; }
-    .instagram { color: #e1306c; }
-    .tiktok { color: #000000; }
-    .location { color: #d9534f; }
-    .phone { color: #28a745; }
+    footer {
+      margin-top: 45px;
+      color: #8e7954;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding-top: 25px;
+      }
+
+      .logo {
+        width: 190px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <h1>🌐 Liens de mes pages</h1>
+
+  <img src="logo-ach-parfum.png" alt="ACH PARFUM Logo" class="logo">
+
+  <h1>ACH PARFUM</h1>
+  <p class="subtitle">RETROUVEZ-NOUS SUR NOS RÉSEAUX</p>
 
   <div class="container">
-    <a href="https://www.facebook.com/profile.php?id=61551710707931" class="link-card" target="_blank">
-      <i class="fab fa-facebook facebook"></i> Facebook
+
+    <a href="https://www.facebook.com/profile.php?id=61551710707931"
+       class="link-card" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-facebook"></i> Facebook
     </a>
-    <a href="https://www.instagram.com/ach_parfum20?igsh=dmN3eXZicDhjYTE3" class="link-card" target="_blank">
-      <i class="fab fa-instagram instagram"></i> Instagram
+
+    <a href="https://www.instagram.com/ach_parfum20?igsh=dmN3eXZicDhjYTE3"
+       class="link-card" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-instagram"></i> Instagram
     </a>
-    <a href="https://www.tiktok.com/@ach.parfum?_t=ZM-8zRToNHpGTd&_r=1" class="link-card" target="_blank">
-      <i class="fab fa-tiktok tiktok"></i> TikTok
+
+    <a href="https://www.tiktok.com/@ach.parfum?_t=ZM-8zRToNHpGTd&_r=1"
+       class="link-card" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-tiktok"></i> TikTok
     </a>
-    <a href="https://maps.app.goo.gl/WttWKCLwj6166nk3A" class="link-card" target="_blank">
-      <i class="fas fa-map-marker-alt location"></i> Localisation
+
+    <a href="https://maps.app.goo.gl/WttWKCLwj6166nk3A"
+       class="link-card" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-map-marker-alt"></i> Localisation
     </a>
+
     <a href="tel:0555109604" class="link-card">
-      <i class="fas fa-phone phone"></i> 0555109604
+      <i class="fas fa-phone"></i> 0555109604
     </a>
+
   </div>
+
+  <footer>
+    © 2026 ACH PARFUM — ALL RIGHTS RESERVED
+  </footer>
+
 </body>
 </html>
